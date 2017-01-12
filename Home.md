@@ -1,19 +1,15 @@
-## rbenv (2017/01)
+## anyenv
 
-rbenv周りのインストール方法がまだ確立出来てないので、当面はマニュアルインストール。
-zshrcへの展開はdotfilesが担当。
-
-### Linux
+*env系は全てanyenvでまとめているが、envのインストールは今のところ手動
 
 ```
-git clone https://github.com/rbenv/rbenv.git ~/.rbenv
-git clone https://github.com/rbenv/ruby-build.git ~/.rbenv/plugins/ruby-build
-git clone https://github.com/ianheggie/rbenv-binstubs.git "$(rbenv root)/plugins/rbenv-binstubs"
+anyenv install rbenv
+anyenv install ndenv
 ```
 
-### Mac OS
+```
+rbenv install X.X.X
+rbenv global X.X.X
+```
 
-```
-brew install rbenv ruby-build
-git clone https://github.com/ianheggie/rbenv-binstubs.git "$(rbenv root)/plugins/rbenv-binstubs"
-```
+等初回にインストールすること
