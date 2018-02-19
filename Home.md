@@ -13,11 +13,18 @@
 ```
 anyenv install rbenv
 anyenv install ndenv
+anyenv install phpenv
 ```
+
+### rbenv
 
 ```
 rbenv install X.X.X
 rbenv global X.X.X
 ```
 
-等初回にインストールすること
+### phpenv
+
+```
+phpenv install X.X.X --with-openssl
+```
