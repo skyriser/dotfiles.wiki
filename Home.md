@@ -27,4 +27,6 @@ rbenv global X.X.X
 
 ```
 phpenv install X.X.X --with-openssl
+phpenv rehash
+composer --version
 ```
