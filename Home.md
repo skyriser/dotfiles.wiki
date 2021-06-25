@@ -12,8 +12,7 @@
 
 ```
 anyenv install rbenv
-anyenv install ndenv
-anyenv install phpenv
+anyenv install nodenv
 ```
 
 ### rbenv
