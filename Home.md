@@ -14,18 +14,3 @@
 anyenv install rbenv
 anyenv install nodenv
 ```
-
-### rbenv
-
-```
-rbenv install X.X.X
-rbenv global X.X.X
-```
-
-### phpenv
-
-```
-phpenv install X.X.X --with-openssl
-phpenv rehash
-composer --version
-```
